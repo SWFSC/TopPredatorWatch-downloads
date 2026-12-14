@@ -2,9 +2,9 @@
 title: "Top Predator Watch Downloads"
 ---
 
-![](images/latest.png)
+![](products/latest/latest.png)
 
-[Full Size Image](images/latest.png)
+[Full Size Image](products/latest/latest.png)
 
 <hr>
 

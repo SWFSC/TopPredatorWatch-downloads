@@ -1,11 +1,11 @@
 library(jsonlite)
 
 types <- list(
-  list(name = "latest", desc = "Latest week images", has_subdirs = FALSE),
+  list(name = "latest", desc = "Latest week flyers", has_subdirs = FALSE),
   list(name = "flyers", desc = "Flyers", has_subdirs = TRUE),
   list(name = "spp_img", desc = "Species Images", has_subdirs = TRUE),
   list(name = "spp_rasters", desc = "Species Rasters", has_subdirs = TRUE),
-  list(name = "rasters", desc = "Rasters", has_subdirs = TRUE)
+  list(name = "rasters", desc = "Flyer Rasters", has_subdirs = TRUE)
 )
 
 upper_dir <- "products"
@@ -65,4 +65,4 @@ for (dirs in types) {
 }
 
 json_output <- toJSON(allfiles, auto_unbox = TRUE, pretty = TRUE)
-writeLines(json_output, "product_files_github.json")
+writeLines(json_output, "data/product_files_github.json")
