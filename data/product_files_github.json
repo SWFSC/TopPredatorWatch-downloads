@@ -42,7 +42,8 @@
               "core_flyer_2026-12-18.png",
               "core_flyer_2026-12-19.png",
               "core_flyer_2026-12-20.png",
-              "core_flyer_2026-12-21.png"
+              "core_flyer_2026-12-21.png",
+              "core_flyer_2026-12-22.png"
             ]
           },
           "11": {
@@ -111,6 +112,7 @@
               "albacoretuna_2026-12-19.png",
               "albacoretuna_2026-12-20.png",
               "albacoretuna_2026-12-21.png",
+              "albacoretuna_2026-12-22.png",
               "black-footedAlbatross_2026-12-01.png",
               "black-footedAlbatross_2026-12-02.png",
               "black-footedAlbatross_2026-12-03.png",
@@ -132,6 +134,7 @@
               "black-footedAlbatross_2026-12-19.png",
               "black-footedAlbatross_2026-12-20.png",
               "black-footedAlbatross_2026-12-21.png",
+              "black-footedAlbatross_2026-12-22.png",
               "blueShark_2026-12-01.png",
               "blueShark_2026-12-02.png",
               "blueShark_2026-12-03.png",
@@ -153,6 +156,7 @@
               "blueShark_2026-12-19.png",
               "blueShark_2026-12-20.png",
               "blueShark_2026-12-21.png",
+              "blueShark_2026-12-22.png",
               "blueWhale_2026-12-01.png",
               "blueWhale_2026-12-02.png",
               "blueWhale_2026-12-03.png",
@@ -174,6 +178,7 @@
               "blueWhale_2026-12-19.png",
               "blueWhale_2026-12-20.png",
               "blueWhale_2026-12-21.png",
+              "blueWhale_2026-12-22.png",
               "californiaSeaLion_2026-12-01.png",
               "californiaSeaLion_2026-12-02.png",
               "californiaSeaLion_2026-12-03.png",
@@ -195,6 +200,7 @@
               "californiaSeaLion_2026-12-19.png",
               "californiaSeaLion_2026-12-20.png",
               "californiaSeaLion_2026-12-21.png",
+              "californiaSeaLion_2026-12-22.png",
               "elephantSeal_2026-12-01.png",
               "elephantSeal_2026-12-02.png",
               "elephantSeal_2026-12-03.png",
@@ -216,6 +222,7 @@
               "elephantSeal_2026-12-19.png",
               "elephantSeal_2026-12-20.png",
               "elephantSeal_2026-12-21.png",
+              "elephantSeal_2026-12-22.png",
               "laysanAlbatross_2026-12-01.png",
               "laysanAlbatross_2026-12-02.png",
               "laysanAlbatross_2026-12-03.png",
@@ -237,6 +244,7 @@
               "laysanAlbatross_2026-12-19.png",
               "laysanAlbatross_2026-12-20.png",
               "laysanAlbatross_2026-12-21.png",
+              "laysanAlbatross_2026-12-22.png",
               "leatherbackTurtle_2026-12-01.png",
               "leatherbackTurtle_2026-12-02.png",
               "leatherbackTurtle_2026-12-03.png",
@@ -258,6 +266,7 @@
               "leatherbackTurtle_2026-12-19.png",
               "leatherbackTurtle_2026-12-20.png",
               "leatherbackTurtle_2026-12-21.png",
+              "leatherbackTurtle_2026-12-22.png",
               "makoShark_2026-12-01.png",
               "makoShark_2026-12-02.png",
               "makoShark_2026-12-03.png",
@@ -279,6 +288,7 @@
               "makoShark_2026-12-19.png",
               "makoShark_2026-12-20.png",
               "makoShark_2026-12-21.png",
+              "makoShark_2026-12-22.png",
               "pacificBluefinTuna_2026-12-01.png",
               "pacificBluefinTuna_2026-12-02.png",
               "pacificBluefinTuna_2026-12-03.png",
@@ -300,6 +310,7 @@
               "pacificBluefinTuna_2026-12-19.png",
               "pacificBluefinTuna_2026-12-20.png",
               "pacificBluefinTuna_2026-12-21.png",
+              "pacificBluefinTuna_2026-12-22.png",
               "salmonShark_2026-12-01.png",
               "salmonShark_2026-12-02.png",
               "salmonShark_2026-12-03.png",
@@ -321,6 +332,7 @@
               "salmonShark_2026-12-19.png",
               "salmonShark_2026-12-20.png",
               "salmonShark_2026-12-21.png",
+              "salmonShark_2026-12-22.png",
               "sootyShearwater_2026-12-01.png",
               "sootyShearwater_2026-12-02.png",
               "sootyShearwater_2026-12-03.png",
@@ -342,6 +354,7 @@
               "sootyShearwater_2026-12-19.png",
               "sootyShearwater_2026-12-20.png",
               "sootyShearwater_2026-12-21.png",
+              "sootyShearwater_2026-12-22.png",
               "whiteShark_2026-12-01.png",
               "whiteShark_2026-12-02.png",
               "whiteShark_2026-12-03.png",
@@ -363,6 +376,7 @@
               "whiteShark_2026-12-19.png",
               "whiteShark_2026-12-20.png",
               "whiteShark_2026-12-21.png",
+              "whiteShark_2026-12-22.png",
               "yellowfinTuna_2026-12-01.png",
               "yellowfinTuna_2026-12-02.png",
               "yellowfinTuna_2026-12-03.png",
@@ -383,7 +397,8 @@
               "yellowfinTuna_2026-12-18.png",
               "yellowfinTuna_2026-12-19.png",
               "yellowfinTuna_2026-12-20.png",
-              "yellowfinTuna_2026-12-21.png"
+              "yellowfinTuna_2026-12-21.png",
+              "yellowfinTuna_2026-12-22.png"
             ]
           },
           "11": {
@@ -1075,7 +1090,21 @@
               "pred_2026-12-21_salmonShark.tiff",
               "pred_2026-12-21_sootyShearwater.tiff",
               "pred_2026-12-21_whiteShark.tiff",
-              "pred_2026-12-21_yellowfinTuna.tiff"
+              "pred_2026-12-21_yellowfinTuna.tiff",
+              "pred_2026-12-22_albacoretuna.tiff",
+              "pred_2026-12-22_black-footedAlbatross.tiff",
+              "pred_2026-12-22_blueShark.tiff",
+              "pred_2026-12-22_blueWhale.tiff",
+              "pred_2026-12-22_californiaSeaLion.tiff",
+              "pred_2026-12-22_elephantSeal.tiff",
+              "pred_2026-12-22_laysanAlbatross.tiff",
+              "pred_2026-12-22_leatherbackTurtle.tiff",
+              "pred_2026-12-22_makoShark.tiff",
+              "pred_2026-12-22_pacificBluefinTuna.tiff",
+              "pred_2026-12-22_salmonShark.tiff",
+              "pred_2026-12-22_sootyShearwater.tiff",
+              "pred_2026-12-22_whiteShark.tiff",
+              "pred_2026-12-22_yellowfinTuna.tiff"
             ]
           },
           "11": {
@@ -1515,7 +1544,9 @@
               "TPW_pred_2026-12-20.nc",
               "TPW_pred_2026-12-20.tiff",
               "TPW_pred_2026-12-21.nc",
-              "TPW_pred_2026-12-21.tiff"
+              "TPW_pred_2026-12-21.tiff",
+              "TPW_pred_2026-12-22.nc",
+              "TPW_pred_2026-12-22.tiff"
             ]
           },
           "11": {
